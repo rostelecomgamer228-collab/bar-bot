@@ -7,8 +7,9 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.context import FSMContext
 
-TOKEN = "YOUR_TOKEN"
-ADMINS = [123456789]  # ← ВСТАВЬ СВОЙ TELEGRAM ID
+import os
+TOKEN = os.getenv("TOKEN")
+ADMINS = [5212463824]  # ← ВСТАВЬ СВОЙ TELEGRAM ID
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
@@ -277,4 +278,5 @@ async def main():
     await dp.start_polling(bot)
 
 if __name__ == "__main__":
+
     asyncio.run(main())
